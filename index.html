@@ -843,6 +843,35 @@
   @keyframes palabra { from { transform: translateY(140%) rotate(2deg); } to { transform: none; } }
 </style>
 <style>/* v26 · portada más larga: un poco más chica para que no pise el metal */ .s1 h1, .s1 .pregunta { font-size: 108px; } .s1 .pregunta { top: 522px; } .s1 h1, .s1 .pregunta { filter: drop-shadow(0 0 22px rgba(6,14,48,.95)) drop-shadow(0 0 8px rgba(6,14,48,.9)); }</style>
+<style>/* v26 · Neo rehecho */
+.s7h h2 { font-size: 96px; }
+.s7h .bajada { top: 468px; width: 1728px; font-size: 28px; }
+.s7h .puente { left: 96px; right: 96px; top: 556px; display: grid; grid-template-columns: 1fr 190px 1fr; align-items: start; }
+.s7h .lado { margin: 0; }
+.s7h .foto { position: relative; height: 262px; border-radius: 18px; overflow: hidden; border: 1px solid rgba(255,158,162,.28); box-shadow: 0 40px 90px -30px rgba(0,0,0,.9); }
+.s7h .foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.s7h .ind img { object-position: center 46%; }
+.s7h .fac img { object-position: top center; }
+.s7h .fac .foto { box-shadow: 0 40px 90px -30px rgba(0,0,0,.9), 0 0 90px -24px rgba(240,34,45,.6); border-color: rgba(255,158,162,.45); }
+.s7h .nota { position: absolute; right: 12px; bottom: 12px; font-size: 15px; padding: 5px 12px; border-radius: 999px; background: rgba(8,10,18,.8); color: #C9CCD6; border: 1px solid rgba(255,255,255,.14); }
+.s7h figcaption { margin-top: 18px; font-size: 22px; line-height: 1.3; color: var(--t2); }
+.s7h figcaption b { display: block; margin-bottom: 4px; font-family: "Space Grotesk", sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.02em; color: var(--blanco); }
+.s7h .nexo { position: relative; height: 262px; display: flex; align-items: center; justify-content: center; }
+.s7h .nexo::before { content: ""; position: absolute; left: 14px; right: 18px; top: 50%; height: 2px; background: linear-gradient(90deg, rgba(255,77,87,.15), #FF4D57); }
+.s7h .nexo::after { content: ""; position: absolute; right: 6px; top: calc(50% - 7px); border: 7px solid transparent; border-left: 12px solid #FF4D57; border-right: 0; }
+.s7h .nexo span { position: relative; padding: 10px 16px; border-radius: 14px; background: #1A0B10; border: 1px solid rgba(255,120,128,.55); font-family: "Space Grotesk", sans-serif; font-size: 19px; font-weight: 600; line-height: 1.15; text-align: center; color: #FFC9CC; box-shadow: 0 0 30px rgba(240,34,45,.45); }
+.s7h .remate { top: 936px; }
+.s7 .vista { right: 96px; top: 176px; width: 800px; }
+.s7 .p-t2 { position: relative; left: auto; right: auto; top: auto; width: 100%; height: 540px; transform: none; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,158,162,.28); }
+.s7 .p-t2 img { height: calc(100% - 36px); object-fit: cover; object-position: top center; }
+.s7 .p-t2 .barra .envivo { margin-left: auto; display: flex; align-items: center; gap: 7px; padding: 4px 11px; border-radius: 999px; background: #E5202B; font-style: normal; font-size: 14px; font-weight: 600; color: #fff; }
+.s7 .p-t2 .barra .envivo i { width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 6px #fff; }
+.s7 .cifras { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; }
+.s7 .cifras div { display: flex; align-items: center; gap: 18px; padding: 18px 26px; border-radius: 16px; background: rgba(24,10,14,.62); border: 1px solid rgba(255,158,162,.25); }
+.s7 .cifras b { font-family: "Space Grotesk", sans-serif; font-size: 58px; font-weight: 600; letter-spacing: -0.045em; line-height: 1; color: #fff; }
+.s7 .cifras span { font-size: 20px; line-height: 1.22; color: #FFC9CC; }
+.s7 .cierre { top: 872px; width: 800px; }
+</style>
 </head>
 <body>
 <div id="aviso-edicion">Modo edición · Cmd/Ctrl + S descarga una copia · E para salir</div>
@@ -1005,28 +1034,19 @@
 
 <section class="slide s7h" data-mundo="neo" data-red="1500 500 560 .35" data-luz="72% 38%">
   <div class="capa seccion" data-a>05 · Qué es Neo Ingeniería</div>
-  <h2 class="capa titular" data-p style="--d:.1s"><span class="plata">Una herramienta</span><br><span class="rojo">para pensar.</span></h2>
-  <div class="capa bajada" data-a style="--d:.5s">Es el área tecnológica de Cursemos Ingeniería: laboratorios interactivos de química, física, geología y matemática, abiertos a cualquier estudiante de la red.</div>
-  <div class="capa pilares">
-    <div class="pilar panel" data-a style="--d:.7s"><b>01 · Qué busca</b><h3>Pensamiento crítico</h3><p>Que el estudiante entienda el porqué, no que solo llegue al resultado.</p></div>
-    <div class="pilar panel" data-a style="--d:.85s"><b>02 · Qué propone</b><h3>Ver y practicar</h3><p>La teoría en movimiento y un tutor que guía paso a paso: pregunta en vez de resolver, y las cuentas las hace el estudiante.</p></div>
-    <div class="pilar panel" data-a style="--d:1s"><b>03 · Qué soluciona</b><h3>Lo que no se ve</h3><p>La teoría que cuesta imaginar en el papel, y las respuestas listas que no enseñan a razonar. Acompaña al docente, no lo reemplaza.</p></div>
+  <h2 class="capa titular" data-p style="--d:.1s"><span class="plata">La tecnología de la industria,</span><br><span class="rojo">en la facultad.</span></h2>
+  <div class="capa bajada" data-a style="--d:.5s">En la industria se simula, se ve en 3D y se decide con datos. Neo lleva esa forma de trabajar a las materias de la facultad.</div>
+  <div class="capa puente">
+    <figure class="lado ind" data-a style="--d:.7s"><div class="foto"><img src="img/rtoc-sala.jpg" alt="Sala de operaciones en tiempo real"><span class="nota">Escena ilustrativa</span></div><figcaption><b>En la industria</b>Simulación, modelos en 3D y datos en tiempo real</figcaption></figure>
+    <div class="nexo" data-a style="--d:.95s"><span>Neo<br>Ingeniería</span></div>
+    <figure class="lado fac" data-a style="--d:1.15s"><div class="foto"><img src="img/organica.png" alt="Laboratorio de Química Orgánica de Neo"></div><figcaption><b>En la facultad, con Neo</b>Laboratorios interactivos: la teoría se ve, se mueve y se practica</figcaption></figure>
   </div>
-  <div class="capa remate" data-a style="--d:1.3s">La inteligencia artificial la usamos para construir las herramientas, <b>no para pensar por el estudiante.</b></div>
+  <div class="capa remate" data-a style="--d:1.4s">9 laboratorios de química, física, geología y matemática. <b>Acompaña al docente, no lo reemplaza.</b></div>
 </section>
 
 
 
 <section class="slide s7" data-mundo="neo" data-red="1420 560 620 .4" data-luz="76% 46%">
-  <div class="escena">
-    <div class="pantalla p-org" style="--d:.5s"><div class="barra"><i></i><i></i><i></i><span>Química Orgánica · Neo</span></div><img src="img/organica.png" alt="Simulador de Química Orgánica"></div>
-    <div class="pantalla p-fis" style="--d:.65s"><div class="barra"><i></i><i></i><i></i><span>Física II · Neo</span></div><img src="img/fisica2.png" alt="Simulador de Física II"></div>
-    <div class="pantalla p-taller" style="--d:.3s"><div class="barra"><i></i><i></i><i></i><span>Taller del final · Análisis Matemático III</span></div><img src="img/taller.png" alt="Herramienta del taller del final"></div>
-  </div>
-  <span class="etiq vivo" style="left:1082px; top:258px; --d:.9s"><i></i>En uso · taller del final, 9 al 11 de diciembre</span>
-  <span class="etiq dato" style="left:968px; top:560px; --d:1.15s"><b>3</b><span>encuentros<br>en la cursada</span></span>
-  <span class="etiq dato" style="left:1618px; top:470px; --d:1.3s"><b>50</b><span>ejercicios<br>con tutor</span></span>
-  <span class="etiq dato txt" style="left:1452px; top:760px; --d:1.45s"><b>Sin IA</b><span>fichas de repaso<br>y tutor paso a paso</span></span>
   <div class="capa seccion" data-a>05 · Neo Ingeniería en la facultad</div>
   <h2 class="capa titular" data-p style="--d:.1s"><span class="plata">Ya entró</span><br><span class="rojo">a la facultad.</span></h2>
   <div class="capa bajada" data-a style="--d:.5s">Se usa dentro de la cursada de la UNCo, con el docente al frente.</div>
@@ -1034,6 +1054,13 @@
     <div class="eslabon" data-a style="--d:.7s"><i class="onda"></i><div class="rotulo">01 · Hoy</div><h4>Una cátedra</h4><p>Análisis Matemático III, en el taller del final.</p></div>
     <div class="eslabon" data-a style="--d:.9s"><div class="rotulo">02 · Ahora</div><h4>Medir y mejorar</h4><p>Qué funciona, qué no y cómo se mejora, con los docentes.</p></div>
     <div class="eslabon" data-a style="--d:1.1s"><div class="rotulo">03 · Después</div><h4>Replicar</h4><p>Un modelo que se puede llevar a otras cátedras, según los resultados.</p></div>
+  </div>
+  <div class="capa vista">
+    <div class="pantalla p-t2" style="--d:.3s"><div class="barra"><i></i><i></i><i></i><span>Taller del final · Análisis Matemático III</span><em class="envivo"><i></i>En uso · 9 al 11 de diciembre</em></div><img src="img/taller.png" alt="Herramienta del taller del final"></div>
+    <div class="cifras">
+      <div data-a style="--d:1s"><b>3</b><span>encuentros<br>en la cursada</span></div>
+      <div data-a style="--d:1.15s"><b>50</b><span>ejercicios<br>con tutor</span></div>
+    </div>
   </div>
   <div class="capa cierre" data-a style="--d:1.5s">Un cambio que empieza ahora.<br><b>Tecpetrol puede ser parte desde el primer paso.</b></div>
 </section>
